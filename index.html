@@ -99,11 +99,18 @@ const catalogProducts = [
 ['TIVIGLASS PLAYER',['مدى الحياة — شاشة واحدة — 4000 دج','مدى الحياة — 5 شاشات — 18000 دج']],['IBO PLAYER',['سنة — 1000 دج','مدى الحياة — 1800 دج']],['IBO PLAYER PRO',['سنة — 1200 دج','مدى الحياة — 2000 دج']],['HOT PLAYER',['سنة — 1200 دج','مدى الحياة — 2000 دج']],['IM PLAYER',['سنة — 2400 دج','مدى الحياة — 3000 دج']],['TIVIMATE',['سنة — 2200 دج','مدى الحياة — 2600 دج']],['BEIN SPORT PREMIUM',['3 أشهر — 9600 دج','6 أشهر — 18000 دج','12 شهر — 36900 دج']],['NETFLIX PREMIUM',['3 أشهر — 9500 دج','4 شاشات']],['NETFLIX STANDARD',['4 أشهر — 9500 دج','شاشتين']],['SHAHID VIP',['3 أشهر — 3000 دج','12 شهر — 9000 دج']],['BLUTV',['12 شهر — 2300 دج']],['BEIN CONNECT',['6 أشهر — 15800 دج','12 شهر — 26800 دج']],['IDOOM ADSL & FIBRE',['Carte 550 — 550 دج','Carte 1100 — 1100 دج','Carte 2150 — 2150 دج','Carte 3200 — 3200 دج']],['IDOOM 4G',['4G — 1100 دج']]
 ];
 const officialLogos = {
+  // Official brand/app marks for recognizable applications only.
   'NETFLIX PREMIUM': 'https://cdn.simpleicons.org/netflix/E50914',
   'NETFLIX STANDARD': 'https://cdn.simpleicons.org/netflix/E50914',
+  'TOD 4K PROMO': 'https://cdn.simpleicons.org/tod/6B4EFF',
+  'TOD FLHD PROMO': 'https://cdn.simpleicons.org/tod/6B4EFF',
+  'SHAHID VIP': 'https://cdn.simpleicons.org/shahid/00AEEF',
+  'TEMU': 'https://cdn.simpleicons.org/temu/FB7701',
+  'TIVIMATE': 'https://cdn.simpleicons.org/android/3DDC84',
   'BEIN SPORT PREMIUM': 'https://commons.wikimedia.org/wiki/Special:FilePath/BeIN_Sports_logo_(vertical_version).svg',
   'BEIN CONNECT': 'https://commons.wikimedia.org/wiki/Special:FilePath/BeIN_Sports_logo_(vertical_version).svg',
-  'TEMU': 'https://cdn.simpleicons.org/temu/FB7701'
+  'IDOOM ADSL & FIBRE': 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Alg%C3%A9rie_T%C3%A9l%C3%A9com_logo.svg/512px-Alg%C3%A9rie_T%C3%A9l%C3%A9com_logo.svg.png',
+  'IDOOM 4G': 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Alg%C3%A9rie_T%C3%A9l%C3%A9com_logo.svg/512px-Alg%C3%A9rie_T%C3%A9l%C3%A9com_logo.svg.png'
 };
 function makeNameArtwork(name){
  const safe=String(name).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
@@ -116,7 +123,7 @@ function makeNameArtwork(name){
  </svg>`;
  return 'data:image/svg+xml;charset=UTF-8,'+encodeURIComponent(svg);
 }
-function makeCards(items, target){const el=document.getElementById(target);el.innerHTML='';items.forEach(([name,prices])=>{const card=document.createElement('article');card.className='card';const img=document.createElement('img');img.className='card-art';img.alt='صورة تعريفية لخدمة '+name;img.loading='lazy';img.decoding='async';const fallbackArtwork=makeNameArtwork(name);const officialLogo=officialLogos[name];img.src=officialLogo||fallbackArtwork;if(officialLogo){img.classList.add('official-logo');img.onerror=()=>{img.onerror=null;img.classList.remove('official-logo');img.src=fallbackArtwork;};}const h=document.createElement('h3');h.textContent=name;const ul=document.createElement('ul');ul.className='prices';prices.forEach(v=>{const li=document.createElement('li');li.textContent=v;ul.appendChild(li)});const b=document.createElement('button');b.className='btn green';b.textContent='اطلب الآن';b.addEventListener('click',()=>{const msg=`السلام عليكم، أريد طلب ${name}: ${prices.join('، ')}. أرجو تأكيد التوفر.`;window.open(`https://wa.me/${phone}?text=${encodeURIComponent(msg)}`,'_blank','noopener')});card.append(img,h,ul,b);el.appendChild(card)})}
+function makeCards(items, target){const el=document.getElementById(target);el.innerHTML='';items.forEach(([name,prices])=>{const card=document.createElement('article');card.className='card';const img=document.createElement('img');img.className='card-art';img.alt='شعار التطبيق أو الخدمة '+name;img.loading='lazy';img.decoding='async';const fallbackArtwork=makeNameArtwork(name);const officialLogo=officialLogos[name];img.src=officialLogo||fallbackArtwork;if(officialLogo){img.classList.add('official-logo');img.onerror=()=>{img.onerror=null;img.classList.remove('official-logo');img.src=fallbackArtwork;};}const h=document.createElement('h3');h.textContent=name;const ul=document.createElement('ul');ul.className='prices';prices.forEach(v=>{const li=document.createElement('li');li.textContent=v;ul.appendChild(li)});const b=document.createElement('button');b.className='btn green';b.textContent='اطلب الآن';b.addEventListener('click',()=>{const msg=`السلام عليكم، أريد طلب ${name}: ${prices.join('، ')}. أرجو تأكيد التوفر.`;window.open(`https://wa.me/${phone}?text=${encodeURIComponent(msg)}`,'_blank','noopener')});card.append(img,h,ul,b);el.appendChild(card)})}
 makeCards(catalogPlans,'planCards');makeCards(catalogProducts,'productCards');
 document.getElementById('productSearch').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase();makeCards(catalogProducts.filter(x=>x[0].toLowerCase().includes(q)), 'productCards')});
 document.getElementById('downSearch').addEventListener('input',e=>{document.getElementById('downResult').textContent=e.target.value.trim()?'لم نعثر على قاعدة أكواد موثقة في الملف الحالي. اضغط اطلب الكود عبر واتساب.':'اكتب اسم التطبيق للبحث عن الكود.'});
