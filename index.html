@@ -28,12 +28,14 @@ section{scroll-margin-top:88px}.section{padding:62px 0}.head{text-align:center;m
 footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);text-align:center;font-size:.9rem}
 @media(max-width:820px){.hero-grid{grid-template-columns:1fr}.hero-art{min-height:270px}.links{display:none}.cards{grid-template-columns:1fr 1fr}.trust{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.nav{height:68px}.nav>.btn{padding:10px 12px;font-size:.85rem}.hero{padding:52px 0 42px}.cards,.steps,.trust{grid-template-columns:1fr}.card{min-height:230px}.section{padding:45px 0}.contact{padding:25px 18px}}
+
+#planCards .card,#productCards .card{min-height:0} .prices{list-style:none;padding:0;margin:12px 0 18px;color:#f4bd55;font-weight:800}.prices li{padding:4px 0;border-bottom:1px solid #ffffff12}.search-empty{grid-column:1/-1;color:#a9b8c9;text-align:center;padding:24px}
 </style>
 </head>
 <body>
 <header><div class="container nav">
 <a class="brand" href="#home"><b>Zakaria</b> Store</a>
-<nav class="links"><a href="#home">الرئيسية</a><a href="#services">الخدمات</a><a href="#how">طريقة الطلب</a><a href="#faq">الأسئلة</a><a href="#payment">طرق الدفع</a><a href="#contact">اتصل بنا</a></nav>
+<nav class="links"><a href="#home">الرئيسية</a><a href="#plans">الباقات</a><a href="#products">المنتجات</a><a href="#downloader">Downloader</a><a href="#services">الخدمات</a><a href="#how">طريقة الطلب</a><a href="#faq">الأسئلة</a><a href="#payment">طرق الدفع</a><a href="#contact">اتصل بنا</a></nav>
 <a class="btn" href="https://wa.me/213662439018" target="_blank" rel="noopener">اطلب عبر واتساب</a>
 </div></header>
 <main>
@@ -47,6 +49,11 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);text-a
 </div>
 <div class="hero-art" aria-label="تصميم توضيحي للخدمات الرقمية"><div class="screen"><div class="play">▶</div><strong>Zakaria Store</strong><small>Digital Services</small></div><span class="float f1">📺 IPTV</span><span class="float f2">خدمات رقمية ✦</span></div>
 </div></section>
+
+<section class="section container" id="plans"><div class="head"><h2>الباقات والأسعار</h2><p>اختر الباقة والمدة المناسبة، ثم اضغط اطلب الآن لإرسال طلبك مباشرة.</p></div><div class="cards" id="planCards"></div></section>
+<section class="section container" id="products"><div class="head"><h2>المنتجات والخدمات المتوفرة</h2><p>الأسعار بالدينار الجزائري — ابحث عن المنتج الذي تريده.</p></div><input id="productSearch" type="search" placeholder="ابحث عن منتج..." style="width:100%;max-width:480px;padding:14px;border-radius:12px;border:1px solid #ffffff30;background:#10243a;color:white;margin-bottom:22px"><div class="cards" id="productCards"></div></section>
+<section class="section container" id="downloader"><div class="head"><h2>أكواد Downloader</h2><p>قسم مخصص للبحث عن أكواد التطبيقات. أرسل اسم التطبيق عبر واتساب إذا لم يظهر الكود.</p></div><div class="contact"><input id="downSearch" placeholder="اكتب اسم التطبيق..." style="width:100%;max-width:420px;padding:13px;border-radius:12px;border:1px solid #ffffff30;background:#10243a;color:white"><p id="downResult">اكتب اسم التطبيق للبحث عن الكود.</p><a class="btn green" href="https://wa.me/213662439018?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D9%83%D9%88%D8%AF%20Downloader" target="_blank">اطلب الكود عبر واتساب</a></div></section>
+
 <section class="section container" id="services"><div class="head"><h2>خدمات المتجر</h2><p>اختر الخدمة واضغط على اطلب الآن للاستفسار عن الباقات المتاحة</p></div>
 <div class="cards">
 <article class="card"><div class="ico">📺</div><h3>اشتراكات IPTV</h3><p>تعرّف على خيارات الاشتراك المتاحة ومدة كل باقة والأجهزة المدعومة.</p><div class="price">السعر حسب الباقة</div><button class="btn green order" data-product="اشتراكات IPTV">اطلب التفاصيل</button></article>
@@ -62,7 +69,7 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);text-a
 </div></section>
 <section class="section container" id="faq"><div class="head"><h2>أسئلة شائعة</h2><p>معلومات تساعدك قبل الطلب</p></div>
 <div class="faq">
-<details><summary>كيف أعرف سعر الاشتراك؟</summary><p>اضغط على زر اطلب التفاصيل وأرسل لنا اسم الخدمة لمعرفة السعر والباقات المتاحة.</p></details>
+<details><summary>كيف أعرف سعر الاشتراك؟</summary><p>الأسعار والمدد معروضة في قسمي الباقات والمنتجات. اختر ما يناسبك واضغط اطلب الآن.</p></details>
 <details><summary>هل يمكنني السؤال قبل الشراء؟</summary><p>نعم، يمكنك التواصل معنا للاستفسار عن التوفر ومدة الاشتراك والأجهزة المدعومة قبل تأكيد الطلب.</p></details>
 <details><summary>كيف أرسل طلبي؟</summary><p>اضغط على أي زر طلب في المتجر، وستنتقل إلى واتساب برسالة تتضمن اسم الخدمة.</p></details>
 </div></section>
@@ -73,6 +80,28 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);text-a
 <footer><div class="container">© <span id="year"></span> Zakaria Store — جميع الحقوق محفوظة</div></footer>
 <script>
 const phone="213662439018";
+
+const catalogPlans = [
+['VIP2',['1 شهر — 1800 دج','3 أشهر — 4000 دج','12 شهر — 12000 دج']],
+['N-SHARE V2 PREMIUM VIP D20-D40',['3 أشهر — 3500 دج']],
+['VIP',['3 أشهر — 3400 دج','6 أشهر — 5800 دج','12 شهر — 10500 دج']],
+['FUNCAM',['شهر — 500 دج','3 أشهر — 900 دج','12 شهر — 1800 دج']],
+['FOREVER',['شهر — 700 دج','3 أشهر — 1400 دج','12 شهر — 3500 دج']],
+['GSHARE',['شهر — 600 دج','3 أشهر — 1000 دج','12 شهر — 2700 دج']],
+['N-SHARE V2 PRO',['12 شهر — 2300 دج']],['IronCam',['12 شهر — 1600 دج']],['Phoenix',['12 شهر — 1400 دج']],['Vanilla',['12 شهر — 1400 دج']],['StarCam Pro',['12 شهر — 1100 دج']],['HI-SHARE PREMIUM',['12 شهر — 2500 دج']]
+];
+const catalogProducts = [
+['IPTV PREMIUM',['12 شهر — 16000 دج','6 أشهر — 9500 دج','3 أشهر — 6000 دج','1 شهر — 2800 دج']],['TOD 4K PROMO',['3 أشهر — 8000 دج']],['TOD FLHD PROMO',['سنة — 9000 دج']],['NETFLY VIP',['3 أشهر — 2300 دج','6 أشهر — 3500 دج','12 شهر — 5500 دج']],['NETFLY BASIC',['12 شهر — 2200 دج']],
+['EAGLE',['1 شهر — 1200 دج','3 أشهر — 2000 دج','6 أشهر — 2800 دج','12 شهر — 4200 دج','24 ساعة — 100 دج']],['DREAMTV',['24 ساعة — 100 دج','شهر — 700 دج','3 أشهر — 1400 دج','6 أشهر — 2200 دج','12 شهر — 3500 دج','24 شهر — 6800 دج']],['NEO 4K',['1 شهر — 1200 دج','3 أشهر — 2000 دج','6 أشهر — 2800 دج','12 شهر — 4200 دج','24 ساعة — 100 دج']],['KING 365',['3 أشهر — 4000 دج','6 أشهر — 5000 دج','12 شهر — 8000 دج']],['INFINITY',['24 ساعة — 300 دج','7 أيام — 1000 دج','1 شهر — 2700 دج','3 أشهر — 4500 دج','6 أشهر — 8000 دج','سنة — 12000 دج']],
+['STRONG',['1 شهر — 1800 دج','3 أشهر — 4000 دج','6 أشهر — 5000 دج','12 شهر — 8000 دج','24 ساعة — 150 دج']],['FUEGO',['1 شهر — 1000 دج','3 أشهر — 2200 دج','6 أشهر — 2800 دج','12 شهر — 4000 دج']],['MMTV',['3 أشهر — 900 دج','6 أشهر — 1500 دج','12 شهر — 2400 دج','24 ساعة — 100 دج']],['DREAM',['1 شهر — 3000 دج','3 أشهر — 4000 دج','6 أشهر — 5000 دج','12 شهر — 7200 دج','24 ساعة — 200 دج']],['EAGLE 4K',['1 شهر — 3000 دج','3 أشهر — 4000 دج','6 أشهر — 5000 دج','12 شهر — 7200 دج','24 ساعة — 150 دج']],['KDMAX',['1 شهر — 600 دج','3 أشهر — 1600 دج','6 أشهر — 2999 دج','12 شهر — 4999 دج','24 ساعة — 100 دج']],['DLTA 4K',['1 شهر — 3000 دج','3 أشهر — 4000 دج','6 أشهر — 5000 دج','12 شهر — 8000 دج']],['RED FOX',['1 شهر — 1000 دج','3 أشهر — 2500 دج','6 أشهر — 4000 دج','12 شهر — 7000 دج','24 ساعة — 100 دج']],['EDGE',['1 شهر — 1200 دج','3 أشهر — 2000 دج','6 أشهر — 2800 دج','12 شهر — 4500 دج']],['TEMU',['1 شهر — 1200 دج','3 أشهر — 2500 دج','6 أشهر — 3500 دج','12 شهر — 5500 دج','24 ساعة — 150 دج']],['BLEU',['1 شهر — 1000 دج','3 أشهر — 2000 دج','6 أشهر — 2500 دج','12 شهر — 3300 دج','24 ساعة — 100 دج']],
+['MEGA STAR',['3 أشهر — 700 دج','6 أشهر — 1100 دج','12 شهر — 1800 دج','24 ساعة — 100 دج']],['FORMULA',['1 شهر — 1000 دج','3 أشهر — 2000 دج','6 أشهر — 2800 دج','12 شهر — 4000 دج','24 ساعة — 100 دج']],['SONIC',['12 شهر — 4000 دج','24 ساعة — 100 دج']],['DINO4K',['1 شهر — 1200 دج','3 أشهر — 2000 دج','6 أشهر — 2800 دج','12 شهر — 4200 دج']],['TREX',['3 أشهر — 4000 دج','6 أشهر — 5000 دج','12 شهر — 8000 دج']],['OTT KILLER 4K',['سعر — 12000 دج']],['NINJA 4K',['3 أشهر — 1600 دج','6 أشهر — 2800 دج','12 شهر — 4000 دج','24 ساعة — 100 دج']],['NEXON',['1 شهر — 1200 دج','3 أشهر — 2000 دج','6 أشهر — 2800 دج','12 شهر — 4200 دج']],['MAX OTT',['1 شهر — 1500 دج','3 أشهر — 2000 دج','6 أشهر — 2800 دج','12 شهر — 4500 دج']],['LION',['6 أشهر — 2800 دج','12 شهر — 4200 دج']],['ESP PRO',['6 أشهر — 3000 دج','12 شهر — 5000 دج']],['ORCA PRO MAX',['6 أشهر — 3000 دج','12 شهر — 4800 دج']],['TV ONE',['3 أشهر — 4000 دج','6 أشهر — 5500 دج','12 شهر — 9000 دج']],['PROSAT',['3 أشهر — 2000 دج','6 أشهر — 2800 دج','12 شهر — 4200 دج']],['MEGA OTT',['6 أشهر — 2800 دج','12 شهر — 4200 دج']],['FOSTO',['3 أشهر — 1050 دج','6 أشهر — 1500 دج','12 شهر — 2400 دج','24 ساعة — 100 دج']],['SMART PLUS',['12 شهر — 4000 دج']],['FAMILY 4K',['6 أشهر — 1300 دج','12 شهر — 2200 دج']],['MY HD',['1 شهر — 500 دج','3 أشهر — 800 دج','6 أشهر — 1200 دج','12 شهر — 2000 دج']],['IRON PRO',['3 أشهر — 1400 دج','6 أشهر — 1800 دج','12 شهر — 2800 دج','24 ساعة — 100 دج']],['ATLAS PRO',['3 أشهر — 1000 دج','6 أشهر — 1700 دج','12 شهر — 2500 دج','24 ساعة — 100 دج']],['GOGO',['12 شهر — 2500 دج']],['LYNX',['1 شهر — 500 دج','3 أشهر — 900 دج','6 أشهر — 1300 دج','12 شهر — 2200 دج']],['MATADOR',['1 شهر — 600 دج','3 أشهر — 1000 دج','6 أشهر — 1500 دج','12 شهر — 2500 دج']],['SHOOTERS',['1 شهر — 500 دج','3 أشهر — 900 دج','6 أشهر — 1300 دج','12 شهر — 2200 دج','24 ساعة — 100 دج']],['JUPITER',['1 شهر — 500 دج','3 أشهر — 800 دج','6 أشهر — 1300 دج','12 شهر — 2000 دج','24 ساعة — 100 دج']],['DAR PLAYER',['1 شهر — 1200 دج','3 أشهر — 2000 دج','6 أشهر — 2800 دج','12 شهر — 4500 دج']],['DRAGON IPTV',['24 ساعة — 100 دج','1 شهر — 500 دج','3 أشهر — 1200 دج','6 أشهر — 2200 دج','12 شهر — 3200 دج']],['ALKASER 8K',['1 شهر — 500 دج','3 أشهر — 1200 دج','6 أشهر — 1800 دج','12 شهر — 2400 دج','15 شهر — 2700 دج','24 ساعة — 100 دج']],['Mibox IPTV',['3 أشهر — 750 دج','6 أشهر — 1100 دج','12 شهر — 1800 دج']],['Mi Star',['24 ساعة — 100 دج','شهر — 500 دج','3 أشهر — 800 دج','6 أشهر — 1000 دج','12 شهر — 1750 دج']],['NeoTV',['12 شهر — 3000 دج']],['HAHA IPTV',['24 ساعة — 100 دج','شهر — 550 دج','3 أشهر — 850 دج','6 أشهر — 1200 دج','12 شهر — 1900 دج']],['Aroma IPTV',['6 أشهر — 2300 دج','12 شهر — 3000 دج']],['Global TV Pro',['24 ساعة — 100 دج','شهر — 500 دج','3 أشهر — 900 دج','6 أشهر — 1350 دج','12 شهر — 2200 دج']],['DMTN',['1 شهر — 2200 دج','3 أشهر — 5500 دج','6 أشهر — 8700 دج','12 شهر — 14000 دج','24 شهر — 27500 دج','12 ساعة — 200 دج']],['PURE',['12 شهر — 16000 دج']],['IPLAY',['12 شهر — 37000 دج']],['GOLDEN OTT',['1 شهر — 1500 دج','3 أشهر — 2700 دج','6 أشهر — 4200 دج','12 شهر — 6000 دج','24 ساعة — 150 دج']],
+['TIVIGLASS PLAYER',['مدى الحياة — شاشة واحدة — 4000 دج','مدى الحياة — 5 شاشات — 18000 دج']],['IBO PLAYER',['سنة — 1000 دج','مدى الحياة — 1800 دج']],['IBO PLAYER PRO',['سنة — 1200 دج','مدى الحياة — 2000 دج']],['HOT PLAYER',['سنة — 1200 دج','مدى الحياة — 2000 دج']],['IM PLAYER',['سنة — 2400 دج','مدى الحياة — 3000 دج']],['TIVIMATE',['سنة — 2200 دج','مدى الحياة — 2600 دج']],['BEIN SPORT PREMIUM',['3 أشهر — 9600 دج','6 أشهر — 18000 دج','12 شهر — 36900 دج']],['NETFLIX PREMIUM',['3 أشهر — 9500 دج','4 شاشات']],['NETFLIX STANDARD',['4 أشهر — 9500 دج','شاشتين']],['SHAHID VIP',['3 أشهر — 3000 دج','12 شهر — 9000 دج']],['BLUTV',['12 شهر — 2300 دج']],['BEIN CONNECT',['6 أشهر — 15800 دج','12 شهر — 26800 دج']],['IDOOM ADSL & FIBRE',['Carte 550 — 550 دج','Carte 1100 — 1100 دج','Carte 2150 — 2150 دج','Carte 3200 — 3200 دج']],['IDOOM 4G',['4G — 1100 دج']]
+];
+function makeCards(items, target){const el=document.getElementById(target);el.innerHTML='';items.forEach(([name,prices])=>{const card=document.createElement('article');card.className='card';const h=document.createElement('h3');h.textContent=name;const ul=document.createElement('ul');ul.className='prices';prices.forEach(v=>{const li=document.createElement('li');li.textContent=v;ul.appendChild(li)});const b=document.createElement('button');b.className='btn green';b.textContent='اطلب الآن';b.addEventListener('click',()=>{const msg=`السلام عليكم، أريد طلب ${name}: ${prices.join('، ')}. أرجو تأكيد التوفر.`;window.open(`https://wa.me/${phone}?text=${encodeURIComponent(msg)}`,'_blank','noopener')});card.append(h,ul,b);el.appendChild(card)})}
+makeCards(catalogPlans,'planCards');makeCards(catalogProducts,'productCards');
+document.getElementById('productSearch').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase();makeCards(catalogProducts.filter(x=>x[0].toLowerCase().includes(q)), 'productCards')});
+document.getElementById('downSearch').addEventListener('input',e=>{document.getElementById('downResult').textContent=e.target.value.trim()?'لم نعثر على قاعدة أكواد موثقة في الملف الحالي. اضغط اطلب الكود عبر واتساب.':'اكتب اسم التطبيق للبحث عن الكود.'});
+
 document.querySelectorAll(".order").forEach(button=>button.addEventListener("click",()=>{
  const product=button.dataset.product;
  const message=`السلام عليكم، أريد معرفة تفاصيل وأسعار: ${product}.`;
