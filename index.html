@@ -33,7 +33,7 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);text-a
 <body>
 <header><div class="container nav">
 <a class="brand" href="#home"><b>Zakaria</b> Store</a>
-<nav class="links"><a href="#home">الرئيسية</a><a href="#services">الخدمات</a><a href="#how">طريقة الطلب</a><a href="#faq">الأسئلة</a><a href="#contact">اتصل بنا</a></nav>
+<nav class="links"><a href="#home">الرئيسية</a><a href="#services">الخدمات</a><a href="#how">طريقة الطلب</a><a href="#faq">الأسئلة</a><a href="#payment">طرق الدفع</a><a href="#contact">اتصل بنا</a></nav>
 <a class="btn" href="https://wa.me/213662439018" target="_blank" rel="noopener">اطلب عبر واتساب</a>
 </div></header>
 <main>
@@ -66,6 +66,8 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);text-a
 <details><summary>هل يمكنني السؤال قبل الشراء؟</summary><p>نعم، يمكنك التواصل معنا للاستفسار عن التوفر ومدة الاشتراك والأجهزة المدعومة قبل تأكيد الطلب.</p></details>
 <details><summary>كيف أرسل طلبي؟</summary><p>اضغط على أي زر طلب في المتجر، وستنتقل إلى واتساب برسالة تتضمن اسم الخدمة.</p></details>
 </div></section>
+<section class="section container" id="payment"><div class="head"><h2>طرق الدفع</h2><p>يمكنك الدفع عبر CCP، ثم إرسال وصل الدفع عبر واتساب لتأكيد طلبك.</p></div>
+<div class="contact"><div class="ico" style="margin:0 auto 12px">💳</div><h3>الدفع عبر CCP</h3><p dir="ltr" style="font-size:1.5rem;font-weight:900;letter-spacing:1px;color:var(--gold);margin:12px 0">1053176995</p><button class="btn" type="button" id="copyCcp">نسخ رقم CCP</button><p style="margin-top:14px">بعد التحويل، أرسل صورة وصل الدفع واسم الخدمة عبر واتساب.</p><a class="btn green" href="https://wa.me/213662439018?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%87%D8%B0%D8%A7%20%D9%88%D8%B5%D9%84%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9" target="_blank" rel="noopener">إرسال وصل الدفع عبر واتساب</a></div></section>
 <section class="section container" id="contact"><div class="contact"><h2>جاهز لطلبك؟</h2><p>تواصل معنا مباشرة لمعرفة التفاصيل والأسعار.</p><a class="btn green" href="https://wa.me/213662439018" target="_blank" rel="noopener">ابدأ المحادثة على واتساب</a><p dir="ltr" style="margin:15px 0 0;color:#d4deea">+213 662 439 018</p></div></section>
 </main>
 <footer><div class="container">© <span id="year"></span> Zakaria Store — جميع الحقوق محفوظة</div></footer>
@@ -77,5 +79,9 @@ document.querySelectorAll(".order").forEach(button=>button.addEventListener("cli
  window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`,"_blank","noopener");
 }));
 document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("copyCcp").addEventListener("click",async()=>{
+ try{await navigator.clipboard.writeText("1053176995");document.getElementById("copyCcp").textContent="تم نسخ رقم CCP ✓";}
+ catch(e){document.getElementById("copyCcp").textContent="رقم CCP: 1053176995";}
+});
 </script>
 </body></html>
