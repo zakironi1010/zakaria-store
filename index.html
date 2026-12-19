@@ -33,12 +33,14 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);text-a
 #planCards .card,#productCards .card{min-height:0} .prices{list-style:none;padding:0;margin:12px 0 18px;color:#f4bd55;font-weight:800}.prices li{padding:4px 0;border-bottom:1px solid #ffffff12}.search-empty{grid-column:1/-1;color:#a9b8c9;text-align:center;padding:24px}
 
 .card-art{display:block;width:100%;height:128px;object-fit:contain;border-radius:14px;margin:0 0 15px;border:1px solid #ffffff20;background:#0b1b2d;padding:10px;box-sizing:border-box}.card-art.official-logo{background:#fff;padding:18px;object-fit:contain}.card h3{overflow-wrap:anywhere}
+
+.order-form{max-width:820px;margin:0 auto;background:linear-gradient(150deg,#142c45,#0d2034);border:1px solid var(--line);border-radius:22px;padding:24px}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.order-form label{display:block;font-weight:750;margin-bottom:6px}.order-form input,.order-form select,.order-form textarea{width:100%;padding:12px;border-radius:11px;border:1px solid #ffffff30;background:#091a2b;color:#fff;font:inherit}.order-form textarea{min-height:90px;resize:vertical}.form-full{grid-column:1/-1}.payment-methods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:15px}.payment-method{border:1px solid var(--line);background:#ffffff08;border-radius:14px;padding:15px}.payment-number{font-size:1.25rem;font-weight:900;color:var(--gold);direction:ltr;letter-spacing:.5px}.payment-method button{margin-top:8px}.payment-note{color:var(--muted);font-size:.92rem}@media(max-width:560px){.form-grid,.payment-methods{grid-template-columns:1fr}.order-form{padding:16px}}
 </style>
 </head>
 <body>
 <header><div class="container nav">
 <a class="brand" href="#home"><b>Zakaria</b> Store</a>
-<nav class="links"><a href="#home">الرئيسية</a><a href="#plans">الباقات</a><a href="#products">المنتجات</a><a href="#downloader">Downloader</a><a href="#services">الخدمات</a><a href="#how">طريقة الطلب</a><a href="#faq">الأسئلة</a><a href="#payment">طرق الدفع</a><a href="#contact">اتصل بنا</a></nav>
+<nav class="links"><a href="#home">الرئيسية</a><a href="#plans">الباقات</a><a href="#products">المنتجات</a><a href="#downloader">Downloader</a><a href="#services">الخدمات</a><a href="#how">طريقة الطلب</a><a href="#send-order">إرسال الطلب</a><a href="#faq">الأسئلة</a><a href="#payment">طرق الدفع</a><a href="#contact">اتصل بنا</a></nav>
 <a class="btn" href="https://wa.me/213662439018" rel="noopener" target="_blank">اطلب عبر واتساب</a>
 </div></header>
 <noscript><div class="container contact" style="margin:18px auto">JavaScript غير مفعّل، لكن الاشتراكات والأسعار ظاهرة أدناه ويمكنك الطلب عبر واتساب.</div></noscript><main>
@@ -68,14 +70,32 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);text-a
 <div class="step"><span class="num">2</span><h3>راسلنا</h3><p>اضغط على زر الطلب وسيفتح واتساب برسالة جاهزة.</p></div>
 <div class="step"><span class="num">3</span><h3>أكد التفاصيل</h3><p>تأكد من السعر والتوفر والتوافق قبل إتمام الدفع.</p></div>
 </div></section>
+<section class="section container" id="send-order"><div class="head"><h2>إرسال الطلب</h2><p>املأ بيانات الطلب واختر طريقة الدفع، ثم أرسل التفاصيل مباشرة عبر واتساب.</p></div>
+<form class="order-form" id="orderForm"><div class="form-grid">
+<div><label for="orderName">الاسم الكامل</label><input id="orderName" name="name" autocomplete="name" required placeholder="اكتب اسمك"></div>
+<div><label for="orderPhone">رقم الهاتف</label><input id="orderPhone" name="phone" type="tel" autocomplete="tel" required placeholder="05 أو 06 أو 07..."></div>
+<div class="form-full"><label for="orderEmail">البريد الإلكتروني (اختياري)</label><input id="orderEmail" name="email" type="email" autocomplete="email" placeholder="name@example.com"></div>
+<div><label for="orderProduct">الاشتراك أو الخدمة</label><select id="orderProduct" required><option value="">اختر الخدمة</option></select></div>
+<div><label for="orderDuration">المدة / العرض</label><select id="orderDuration" required disabled><option value="">اختر المدة</option></select></div>
+<div><label for="orderPayment">طريقة الدفع</label><select id="orderPayment" required><option value="">اختر طريقة الدفع</option><option>CCP</option><option>BaridiMob</option><option>البطاقة الذهبية</option><option>CIB</option><option>Flexy</option></select></div>
+<div><label for="orderAddress">الولاية / العنوان (اختياري)</label><input id="orderAddress" placeholder="الولاية أو العنوان"></div>
+<div class="form-full"><label for="orderNote">ملاحظة إضافية (اختياري)</label><textarea id="orderNote" placeholder="اكتب أي تفاصيل تريد إضافتها"></textarea></div>
+<div class="form-full"><p id="orderTotal" class="payment-note">اختر الاشتراك والمدة لعرض السعر.</p><button class="btn green" type="submit" style="width:100%">إرسال الطلب عبر واتساب</button></div>
+</div></form></section>
 <section class="section container" id="faq"><div class="head"><h2>أسئلة شائعة</h2><p>معلومات تساعدك قبل الطلب</p></div>
 <div class="faq">
 <details><summary>كيف أعرف سعر الاشتراك؟</summary><p>الأسعار والمدد معروضة في قسمي الباقات والمنتجات. اختر ما يناسبك واضغط اطلب الآن.</p></details>
 <details><summary>هل يمكنني السؤال قبل الشراء؟</summary><p>نعم، يمكنك التواصل معنا للاستفسار عن التوفر ومدة الاشتراك والأجهزة المدعومة قبل تأكيد الطلب.</p></details>
 <details><summary>كيف أرسل طلبي؟</summary><p>اضغط على أي زر طلب في المتجر، وستنتقل إلى واتساب برسالة تتضمن اسم الخدمة.</p></details>
 </div></section>
-<section class="section container" id="payment"><div class="head"><h2>طرق الدفع</h2><p>يمكنك الدفع عبر CCP، ثم إرسال وصل الدفع عبر واتساب لتأكيد طلبك.</p></div>
-<div class="contact"><div class="ico" style="margin:0 auto 12px">💳</div><h3>الدفع عبر CCP</h3><p dir="ltr" style="font-size:1.5rem;font-weight:900;letter-spacing:1px;color:var(--gold);margin:12px 0">1053176995</p><button class="btn" id="copyCcp" type="button">نسخ رقم CCP</button><p style="margin-top:14px">بعد التحويل، أرسل صورة وصل الدفع واسم الخدمة عبر واتساب.</p><a class="btn green" href="https://wa.me/213662439018?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%87%D8%B0%D8%A7%20%D9%88%D8%B5%D9%84%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9" rel="noopener" target="_blank">إرسال وصل الدفع عبر واتساب</a></div></section>
+<section class="section container" id="payment"><div class="head"><h2>طرق الدفع</h2><p>اختر طريقة الدفع المناسبة عند إرسال الطلب. بعد التحويل أرسل وصل الدفع عبر واتساب.</p></div>
+<div class="payment-methods">
+<div class="payment-method"><h3>الدفع عبر CCP</h3><div class="payment-number">1053176995</div><button class="btn" type="button" data-copy="1053176995">نسخ رقم CCP</button></div>
+<div class="payment-method"><h3>الدفع عبر BaridiMob</h3><div class="payment-number">00799999001053176930</div><button class="btn" type="button" data-copy="00799999001053176930">نسخ رقم BaridiMob</button></div>
+<div class="payment-method"><h3>البطاقة الذهبية</h3><p class="payment-note">اختر البطاقة الذهبية في نموذج الطلب، وسنرسل لك تعليمات الدفع المناسبة لتأكيد الطلب.</p></div>
+<div class="payment-method"><h3>CIB</h3><p class="payment-note">اختر CIB في نموذج الطلب للتنسيق حول تفاصيل الدفع.</p></div>
+<div class="payment-method"><h3>Flexy</h3><p class="payment-note">اختر Flexy في نموذج الطلب، واكتب رقم الهاتف المعني في الملاحظات.</p></div>
+</div><div class="contact" style="margin-top:18px"><p>بعد الدفع، أرسل صورة وصل الدفع واسم الاشتراك عبر واتساب.</p><a class="btn green" href="https://wa.me/213662439018?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%87%D8%B0%D8%A7%20%D9%88%D8%B5%D9%84%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9" rel="noopener" target="_blank">إرسال وصل الدفع عبر واتساب</a></div></section>
 <section class="section container" id="contact"><div class="contact"><h2>جاهز لطلبك؟</h2><p>تواصل معنا مباشرة لمعرفة التفاصيل والأسعار.</p><a class="btn green" href="https://wa.me/213662439018" rel="noopener" target="_blank">ابدأ المحادثة على واتساب</a><p dir="ltr" style="margin:15px 0 0;color:#d4deea">+213 662 439 018</p></div></section>
 </main>
 <footer><div class="container">© <span id="year"></span> Zakaria Store — جميع الحقوق محفوظة</div></footer>
@@ -210,7 +230,7 @@ function makeCards(items, target){
   card.append(h,ul,b);el.appendChild(card)
  });
 }
-makeCards(catalogPlans, 'planCards');makeCards(catalogPlans,'planCards');makeCards(catalogProducts,'productCards');
+makeCards(catalogPlans, 'planCards');makeCards(catalogProducts,'productCards');
 document.getElementById('productSearch').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase();makeCards(catalogProducts.filter(x=>x[0].toLowerCase().includes(q)), 'productCards')});
 document.getElementById('downSearch').addEventListener('input',e=>{document.getElementById('downResult').textContent=e.target.value.trim()?'لم نعثر على قاعدة أكواد موثقة في الملف الحالي. اضغط اطلب الكود عبر واتساب.':'اكتب اسم التطبيق للبحث عن الكود.'});
 
@@ -220,9 +240,41 @@ document.querySelectorAll(".order").forEach(button=>button.addEventListener("cli
  window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`,"_blank","noopener");
 }));
 document.getElementById("year").textContent=new Date().getFullYear();
-document.getElementById("copyCcp").addEventListener("click",async()=>{
- try{await navigator.clipboard.writeText("1053176995");document.getElementById("copyCcp").textContent="تم نسخ رقم CCP ✓";}
- catch(e){document.getElementById("copyCcp").textContent="رقم CCP: 1053176995";}
+document.querySelectorAll('[data-copy]').forEach(button=>button.addEventListener('click',async()=>{
+ const value=button.dataset.copy;
+ try{await navigator.clipboard.writeText(value);button.textContent='تم النسخ ✓';}
+ catch(e){button.textContent=value;}
+}));
+
+// Build the order form directly from the same product and price catalog shown in the store.
+const allCatalog=[...catalogPlans,...catalogProducts];
+const productSelect=document.getElementById('orderProduct');
+const durationSelect=document.getElementById('orderDuration');
+const totalLabel=document.getElementById('orderTotal');
+allCatalog.forEach(([name])=>{const opt=document.createElement('option');opt.value=name;opt.textContent=name;productSelect.appendChild(opt)});
+function updateOrderDurations(){
+ const item=allCatalog.find(x=>x[0]===productSelect.value);
+ durationSelect.innerHTML='<option value="">اختر المدة / العرض</option>';
+ durationSelect.disabled=!item;
+ if(item){item[1].forEach(price=>{const opt=document.createElement('option');opt.value=price;opt.textContent=price;durationSelect.appendChild(opt)})}
+ totalLabel.textContent='اختر الاشتراك والمدة لعرض السعر.';
+}
+productSelect.addEventListener('change',updateOrderDurations);
+durationSelect.addEventListener('change',()=>{totalLabel.textContent=durationSelect.value?'السعر المختار: '+durationSelect.value:'اختر المدة / العرض.'});
+document.getElementById('orderForm').addEventListener('submit',event=>{
+ event.preventDefault();
+ const name=document.getElementById('orderName').value.trim();
+ const customerPhone=document.getElementById('orderPhone').value.trim();
+ const email=document.getElementById('orderEmail').value.trim();
+ const product=productSelect.value;const duration=durationSelect.value;
+ const payment=document.getElementById('orderPayment').value;
+ const address=document.getElementById('orderAddress').value.trim();
+ const note=document.getElementById('orderNote').value.trim();
+ if(!name||!customerPhone||!product||!duration||!payment){alert('يرجى ملء الحقول المطلوبة واختيار الاشتراك والمدة وطريقة الدفع.');return;}
+ const lines=['السلام عليكم، أريد تأكيد هذا الطلب من Zakaria Store.','الاسم: '+name,'رقم الهاتف: '+customerPhone,'الخدمة: '+product,'المدة / العرض: '+duration,'طريقة الدفع: '+payment];
+ if(email)lines.push('البريد الإلكتروني: '+email);if(address)lines.push('العنوان: '+address);if(note)lines.push('ملاحظات: '+note);
+ lines.push('أرجو تأكيد التوفر وإرسال تعليمات إتمام الطلب.');
+ window.open('https://wa.me/'+phone+'?text='+encodeURIComponent(lines.join('\n')),'_blank','noopener');
 });
 </script>
 </body></html>
