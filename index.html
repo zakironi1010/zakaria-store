@@ -3,74 +3,79 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#071426">
-<title>Zakaria Store | الخدمات الرقمية</title>
+<meta name="theme-color" content="#07111f">
+<meta name="description" content="Zakaria Store - اشتراكات IPTV وخدمات رقمية مع طلب مباشر عبر واتساب.">
+<title>Zakaria Store | متجرك للخدمات الرقمية</title>
 <style>
-:root{--bg:#071426;--panel:#0e2038;--panel2:#122944;--gold:#f4bd55;--text:#f5f7fb;--muted:#aab8ca;--line:#263b55;--green:#20c878}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#17385a 0,transparent 32%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.7}
-a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
-header{padding:20px 0;border-bottom:1px solid #ffffff16;position:sticky;top:0;background:#071426eF;backdrop-filter:blur(12px);z-index:5}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:900;font-size:1.35rem;letter-spacing:.3px}.brand span{color:var(--gold)}.navlinks{display:flex;gap:22px;color:var(--muted);font-size:.95rem}
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 18px;border-radius:12px;background:var(--gold);color:#172033;font-weight:800;border:0;cursor:pointer}
-.hero{padding:78px 0 58px;text-align:center}.eyebrow{display:inline-block;border:1px solid #f4bd5555;color:var(--gold);padding:5px 13px;border-radius:99px;font-size:.9rem}
-h1{font-size:clamp(2.1rem,6vw,4.1rem);line-height:1.2;margin:18px 0}.hero p{color:var(--muted);max-width:680px;margin:0 auto 25px;font-size:1.08rem}
-.hero .btn{padding:14px 25px}.section{padding:38px 0 64px}.sectionhead{text-align:center;margin-bottom:28px}.sectionhead h2{font-size:2rem;margin:0 0 5px}.sectionhead p{color:var(--muted);margin:0}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(150deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;min-height:260px;box-shadow:0 16px 35px #0002}
-.icon{width:48px;height:48px;display:grid;place-items:center;border-radius:14px;background:#f4bd551b;font-size:1.5rem;margin-bottom:12px}.card h3{font-size:1.25rem;margin:0 0 8px}.card p{color:var(--muted);margin:0 0 18px;flex:1}.price{font-size:1.15rem;color:var(--gold);font-weight:900;margin-bottom:14px}.card .btn{width:100%;background:var(--green);color:#062416}
-.note{margin-top:20px;color:var(--muted);font-size:.9rem;text-align:center}
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.feature{padding:18px;background:#ffffff08;border:1px solid #ffffff12;border-radius:16px;text-align:center}.feature b{display:block;margin-bottom:4px}.feature span{color:var(--muted);font-size:.92rem}
-.contact{background:linear-gradient(120deg,#173554,#10233b);border:1px solid var(--line);border-radius:22px;padding:30px;text-align:center}.contact p{color:var(--muted)}
-footer{border-top:1px solid #ffffff16;padding:24px 0;color:var(--muted);text-align:center;font-size:.9rem}
-@media(max-width:800px){.grid{grid-template-columns:1fr 1fr}.features{grid-template-columns:1fr}.navlinks{display:none}.hero{padding:55px 0 38px}}
-@media(max-width:520px){.grid{grid-template-columns:1fr}.card{min-height:230px}}
+:root{--bg:#07111f;--bg2:#0b1b2d;--card:#10243a;--gold:#f4bd55;--gold2:#ffe0a0;--white:#f7f8fb;--muted:#a9b8c9;--line:#ffffff18;--green:#19bd78}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.75}
+a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:#07111fee;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:950;font-size:1.35rem;letter-spacing:.2px}.brand b{color:var(--gold)}.links{display:flex;gap:24px;color:var(--muted);font-size:.94rem}.links a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:13px;padding:12px 20px;background:var(--gold);color:#172235;font-weight:850;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}.btn.green{background:var(--green);color:#032719}.btn.ghost{background:#ffffff0c;border:1px solid var(--line);color:var(--white)}
+.hero{padding:76px 0 64px;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:460px;height:460px;border-radius:50%;background:#eeb94a12;filter:blur(25px);top:-210px;right:-130px;pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px;position:relative}.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid #f4bd5555;color:var(--gold2);border-radius:99px;padding:6px 14px;font-size:.9rem;background:#f4bd550c}
+h1{font-size:clamp(2.35rem,5.5vw,4.4rem);line-height:1.2;margin:18px 0}.gold{color:var(--gold)}.lead{color:var(--muted);font-size:1.08rem;max-width:600px;margin:0 0 25px}.actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-art{min-height:330px;border:1px solid #ffffff20;border-radius:28px;background:radial-gradient(circle at 50% 20%,#25476a,#10243a 60%,#0b1b2d);display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:0 24px 70px #0005}
+.screen{width:72%;height:220px;border:8px solid #1c2b3b;border-radius:22px;background:linear-gradient(145deg,#183b5c,#091523);box-shadow:0 16px 45px #0008;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center}.screen .play{width:62px;height:62px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:#172235;font-size:1.6rem;margin-bottom:10px}.screen strong{font-size:1.35rem}.screen small{color:var(--muted)}
+.float{position:absolute;background:#0b1b2deF;border:1px solid #ffffff25;border-radius:14px;padding:10px 14px;color:var(--gold2);font-weight:750}.f1{top:28px;left:22px}.f2{bottom:28px;right:18px}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:32px}.trust div{border:1px solid var(--line);background:#ffffff08;border-radius:14px;padding:13px;text-align:center;color:var(--muted);font-size:.92rem}.trust b{display:block;color:var(--white);font-size:1rem}
+section{scroll-margin-top:88px}.section{padding:62px 0}.head{text-align:center;margin-bottom:30px}.head h2{font-size:clamp(1.7rem,4vw,2.4rem);margin:0 0 5px}.head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(150deg,#142c45,#0d2034);border:1px solid var(--line);border-radius:20px;padding:23px;display:flex;flex-direction:column;min-height:275px;transition:.2s}.card:hover{transform:translateY(-4px);border-color:#f4bd5566}.ico{width:52px;height:52px;border-radius:15px;background:#f4bd5518;display:grid;place-items:center;font-size:1.65rem;margin-bottom:12px}.card h3{margin:0 0 6px;font-size:1.25rem}.card p{color:var(--muted);margin:0 0 15px;flex:1}.price{font-weight:900;color:var(--gold);margin-bottom:13px}.card .btn{width:100%}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.step{background:#ffffff08;border:1px solid var(--line);border-radius:17px;padding:20px}.num{width:34px;height:34px;display:grid;place-items:center;background:var(--gold);color:#172235;border-radius:10px;font-weight:950}.step h3{margin:10px 0 4px}.step p{color:var(--muted);margin:0;font-size:.94rem}
+.faq{max-width:800px;margin:auto}.faq details{border:1px solid var(--line);background:#ffffff07;border-radius:14px;padding:15px 18px;margin:10px 0}.faq summary{font-weight:800;cursor:pointer}.faq details p{color:var(--muted);margin:10px 0 0}
+.contact{background:linear-gradient(120deg,#173653,#10243a);border:1px solid #ffffff20;border-radius:24px;padding:34px;text-align:center}.contact p{color:var(--muted);margin:4px 0 20px}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);text-align:center;font-size:.9rem}
+@media(max-width:820px){.hero-grid{grid-template-columns:1fr}.hero-art{min-height:270px}.links{display:none}.cards{grid-template-columns:1fr 1fr}.trust{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.nav{height:68px}.nav>.btn{padding:10px 12px;font-size:.85rem}.hero{padding:52px 0 42px}.cards,.steps,.trust{grid-template-columns:1fr}.card{min-height:230px}.section{padding:45px 0}.contact{padding:25px 18px}}
 </style>
 </head>
 <body>
-<header><div class="wrap nav">
-<a class="brand" href="#"><span>Zakaria</span> Store</a>
-<nav class="navlinks"><a href="#home">الرئيسية</a><a href="#plans">الخدمات</a><a href="#why">لماذا نحن؟</a><a href="#contact">اتصل بنا</a></nav>
+<header><div class="container nav">
+<a class="brand" href="#home"><b>Zakaria</b> Store</a>
+<nav class="links"><a href="#home">الرئيسية</a><a href="#services">الخدمات</a><a href="#how">طريقة الطلب</a><a href="#faq">الأسئلة</a><a href="#contact">اتصل بنا</a></nav>
 <a class="btn" href="https://wa.me/213662439018" target="_blank" rel="noopener">اطلب عبر واتساب</a>
 </div></header>
 <main>
-<section class="hero wrap" id="home">
-<span class="eyebrow">مرحباً بك في متجر زكرياء</span>
-<h1>كل خدماتك الرقمية<br><span style="color:var(--gold)">في مكان واحد</span></h1>
-<p>اكتشف اشتراكات IPTV والخدمات الرقمية بسهولة. اختر الخدمة المناسبة لك وأرسل طلبك مباشرة عبر واتساب.</p>
-<a class="btn" href="#plans">اكتشف الخدمات　↓</a>
-</section>
-<section class="section wrap" id="plans">
-<div class="sectionhead"><h2>خدماتنا</h2><p>اختر الخدمة واضغط على اطلب الآن للتواصل معنا</p></div>
-<div class="grid">
-<article class="card"><div class="icon">📺</div><h3>اشتراك IPTV</h3><p>اشتراكات لمشاهدة القنوات والمحتوى عبر الإنترنت. تواصل معنا لمعرفة الباقات المتاحة.</p><div class="price">السعر حسب الباقة</div><button class="btn order" data-product="اشتراك IPTV">اطلب الآن</button></article>
-<article class="card"><div class="icon">🎬</div><h3>خدمات المشاهدة</h3><p>حلول وخدمات رقمية للترفيه والمشاهدة. اسألنا عن الخيارات المتوفرة.</p><div class="price">السعر حسب الخدمة</div><button class="btn order" data-product="خدمات المشاهدة">اطلب الآن</button></article>
-<article class="card"><div class="icon">💻</div><h3>خدمات رقمية</h3><p>خدمات رقمية متنوعة حسب الطلب والتوفر.</p><div class="price">اطلب عرض السعر</div><button class="btn order" data-product="خدمات رقمية">اطلب الآن</button></article>
+<section class="hero container" id="home"><div class="hero-grid">
+<div>
+<span class="pill">✦ أهلاً بك في متجر زكرياء</span>
+<h1>خدماتك الرقمية<br><span class="gold">بكل سهولة</span></h1>
+<p class="lead">اكتشف اشتراكات IPTV والخدمات الرقمية المتاحة. اختر الخدمة التي تناسبك، واسألنا عن التفاصيل والأسعار، ثم أرسل طلبك مباشرة عبر واتساب.</p>
+<div class="actions"><a class="btn" href="#services">اكتشف الخدمات　↓</a><a class="btn ghost" href="https://wa.me/213662439018" target="_blank" rel="noopener">تواصل معنا</a></div>
+<div class="trust"><div>⚡<b>طلب سريع</b>عبر واتساب</div><div>🤝<b>تواصل مباشر</b>قبل تأكيد الطلب</div><div>✓<b>تفاصيل واضحة</b>والسعر قبل الشراء</div></div>
 </div>
-<p class="note">الأسعار والباقات تُؤكد عبر واتساب قبل إتمام الطلب.</p>
-</section>
-<section class="section wrap" id="why">
-<div class="sectionhead"><h2>لماذا تختار متجر زكرياء؟</h2><p>تجربة طلب بسيطة ومباشرة</p></div>
-<div class="features">
-<div class="feature">⚡<b>طلب سريع</b><span>تواصل مباشر دون خطوات معقدة</span></div>
-<div class="feature">🤝<b>تواصل مباشر</b><span>استفسر عن الخدمة قبل الشراء</span></div>
-<div class="feature">🔒<b>وضوح في الطلب</b><span>تأكيد التفاصيل والسعر قبل الدفع</span></div>
-</div>
-</section>
-<section class="section wrap" id="contact"><div class="contact">
-<h2>هل لديك سؤال؟</h2><p>راسلنا على واتساب وسنساعدك في اختيار الخدمة المناسبة.</p>
-<a class="btn" style="background:var(--green);color:#062416" href="https://wa.me/213662439018" target="_blank" rel="noopener">تواصل عبر WhatsApp</a>
-<p dir="ltr">+213 662 439 018</p>
+<div class="hero-art" aria-label="تصميم توضيحي للخدمات الرقمية"><div class="screen"><div class="play">▶</div><strong>Zakaria Store</strong><small>Digital Services</small></div><span class="float f1">📺 IPTV</span><span class="float f2">خدمات رقمية ✦</span></div>
 </div></section>
+<section class="section container" id="services"><div class="head"><h2>خدمات المتجر</h2><p>اختر الخدمة واضغط على اطلب الآن للاستفسار عن الباقات المتاحة</p></div>
+<div class="cards">
+<article class="card"><div class="ico">📺</div><h3>اشتراكات IPTV</h3><p>تعرّف على خيارات الاشتراك المتاحة ومدة كل باقة والأجهزة المدعومة.</p><div class="price">السعر حسب الباقة</div><button class="btn green order" data-product="اشتراكات IPTV">اطلب التفاصيل</button></article>
+<article class="card"><div class="ico">🎬</div><h3>خدمات المشاهدة</h3><p>اسأل عن الخدمات المتوفرة والتوافق مع جهازك قبل تأكيد الطلب.</p><div class="price">السعر حسب الخدمة</div><button class="btn green order" data-product="خدمات المشاهدة">اطلب التفاصيل</button></article>
+<article class="card"><div class="ico">💻</div><h3>خدمات رقمية</h3><p>خدمات رقمية متنوعة حسب التوفر والطلب.</p><div class="price">اطلب عرض السعر</div><button class="btn green order" data-product="خدمات رقمية">اطلب التفاصيل</button></article>
+</div>
+</section>
+<section class="section container" id="how"><div class="head"><h2>كيف تطلب؟</h2><p>ثلاث خطوات بسيطة لإرسال طلبك</p></div>
+<div class="steps">
+<div class="step"><span class="num">1</span><h3>اختر الخدمة</h3><p>تصفح الخدمات وحدد ما تريد الاستفسار عنه.</p></div>
+<div class="step"><span class="num">2</span><h3>راسلنا</h3><p>اضغط على زر الطلب وسيفتح واتساب برسالة جاهزة.</p></div>
+<div class="step"><span class="num">3</span><h3>أكد التفاصيل</h3><p>تأكد من السعر والتوفر والتوافق قبل إتمام الدفع.</p></div>
+</div></section>
+<section class="section container" id="faq"><div class="head"><h2>أسئلة شائعة</h2><p>معلومات تساعدك قبل الطلب</p></div>
+<div class="faq">
+<details><summary>كيف أعرف سعر الاشتراك؟</summary><p>اضغط على زر اطلب التفاصيل وأرسل لنا اسم الخدمة لمعرفة السعر والباقات المتاحة.</p></details>
+<details><summary>هل يمكنني السؤال قبل الشراء؟</summary><p>نعم، يمكنك التواصل معنا للاستفسار عن التوفر ومدة الاشتراك والأجهزة المدعومة قبل تأكيد الطلب.</p></details>
+<details><summary>كيف أرسل طلبي؟</summary><p>اضغط على أي زر طلب في المتجر، وستنتقل إلى واتساب برسالة تتضمن اسم الخدمة.</p></details>
+</div></section>
+<section class="section container" id="contact"><div class="contact"><h2>جاهز لطلبك؟</h2><p>تواصل معنا مباشرة لمعرفة التفاصيل والأسعار.</p><a class="btn green" href="https://wa.me/213662439018" target="_blank" rel="noopener">ابدأ المحادثة على واتساب</a><p dir="ltr" style="margin:15px 0 0;color:#d4deea">+213 662 439 018</p></div></section>
 </main>
-<footer><div class="wrap">© <span id="year"></span> Zakaria Store — جميع الحقوق محفوظة</div></footer>
+<footer><div class="container">© <span id="year"></span> Zakaria Store — جميع الحقوق محفوظة</div></footer>
 <script>
 const phone="213662439018";
-document.querySelectorAll(".order").forEach(button=>{
- button.addEventListener("click",()=>{
-  const product=button.dataset.product;
-  const message=`السلام عليكم، أريد الاستفسار وطلب: ${product}.`;
-  window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`,"_blank","noopener");
- });
-});
+document.querySelectorAll(".order").forEach(button=>button.addEventListener("click",()=>{
+ const product=button.dataset.product;
+ const message=`السلام عليكم، أريد معرفة تفاصيل وأسعار: ${product}.`;
+ window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`,"_blank","noopener");
+}));
 document.getElementById("year").textContent=new Date().getFullYear();
 </script>
 </body></html>
